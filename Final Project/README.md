@@ -1,28 +1,37 @@
-BodyBalance AI
+# BodyBalance AI
 
-AI-assisted activity and recovery decision support.
+**AI-Assisted Activity and Recovery Decision Support**
 
-Live demo: https://bodybalanceai.lovable.app
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20App-8977b5?style=for-the-badge)](https://bodybalanceai.lovable.app)
 
-BodyBalance AI is a wellness prototype that helps you decide what to do today based on how you feel.
+## About the Project
 
-About this repository
+BodyBalance AI is a wellness-focused application designed to help users make informed daily activity and recovery decisions based on how they feel.
 
-This is our final project for CS3151 Software Engineering (Fall 2026). It contains:
+The application considers daily wellness indicators, such as sleep quality, energy levels, mood, and recovery status, to provide personalized activity and recovery suggestions. Its goal is to encourage users to better understand their bodies and make more informed decisions about their daily well-being.
 
-Final SRS: software requirements specification and system design
+## About This Repository
 
-Code prototype: source code of the BodyBalance AI app
+This repository contains our final project for **CS3151 – Software Engineering (Fall 2026)**, including the following deliverables:
 
-Video demo: a walkthrough of the prototype
+- **Final SRS:** Software Requirements Specification, including system requirements and design documentation.
+- **Source Code:** The code prototype and implementation of the BodyBalance AI application.
+- **Video Demo:** A walkthrough demonstrating the application's main features and functionality.
+- **Pitch Poster:** The project poster prepared for the final presentation.
 
-Pitch poster: the poster used to present the project
-Features
+## Key Features
 
-Daily check-in (sleep, energy, mood, recovery)
-Pain Locator for mapping discomfort
-Optional posture observations with MediaPipe
-Rule-based activity and recovery guidance
+- **Daily Wellness Check-in:** Allows users to record their sleep, energy, mood, and recovery levels.
+- **Pain Locator:** Helps users identify and map areas of discomfort on the body.
+- **Posture Observation:** Provides optional posture observations using MediaPipe.
+- **Activity and Recovery Recommendations:** Offers rule-based guidance to help users choose suitable daily activities and recovery options based on their check-in information.
 
-Wellness guidance only, not a medical diagnosis or exercise clearance.
+## Live Demo
 
+Explore the application:
+
+**[BodyBalance AI – Live Application](https://bodybalanceai.lovable.app)**
+
+## Disclaimer
+
+BodyBalance AI is a wellness support tool intended for general informational purposes only. It does not provide medical diagnoses, replace professional medical advice, or determine whether a user is medically cleared to exercise.
